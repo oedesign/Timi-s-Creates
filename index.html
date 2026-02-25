@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TML Creates | Cinematic Photo & Video Storytelling</title>
+  <meta name="description" content="TML Creates (Timi Creates) is a premium photography and videography brand delivering authentic, cinematic storytelling for events, brands, and personal moments." />
+  <meta property="og:title" content="TML Creates | Cinematic Storytelling" />
+  <meta property="og:description" content="Explore featured photo and video projects, then book your session quickly via WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tmlcreates.com/" />
+  <meta property="og:image" content="https://images.pexels.com/photos/3194524/pexels-photo-3194524.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://images.pexels.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand">TML Creates</a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="archive.html">Archive</a><a href="reels.html">Reels</a><a href="booking.html">Book</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" style="background-image:url('https://images.pexels.com/photos/3194524/pexels-photo-3194524.jpeg?auto=compress&cs=tinysrgb&w=1600');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Cinematic stories. Authentic moments.</h1>
+      <p>Premium photography and videography for people, events, and brands that want lasting impact.</p>
+      <div class="cta-row">
+        <a class="btn" href="portfolio.html">View Work</a>
+        <a class="btn btn-light" href="booking.html">Book a Session</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="container split">
+      <img src="https://images.pexels.com/photos/5792641/pexels-photo-5792641.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Timi Creates portrait" />
+      <div>
+        <h2>About TML Creates</h2>
+        <p>TML Creates helps clients preserve meaningful moments through documentary-style storytelling, refined editing, and a clean cinematic finish.</p>
+        <a href="about.html" class="text-link">Read full story →</a>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Core Services</h2>
+      <div class="grid grid-3">
+        <article class="card"><h3>Event Videography</h3><p>Weddings, corporate events, dinners, and church programs captured with precision.</p><a href="services.html">Explore</a></article>
+        <article class="card"><h3>Documentary Storytelling</h3><p>Human-centered narratives designed to feel authentic, emotional, and timeless.</p><a href="services.html">Explore</a></article>
+        <article class="card"><h3>Brand & Creative Content</h3><p>Visual branding and short-form content for personal brands and small businesses.</p><a href="services.html">Explore</a></article>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Featured Portfolio</h2>
+      <div id="featuredGrid" class="grid grid-3"></div>
+    </section>
+
+    <section class="container testimonials">
+      <h2>What clients say</h2>
+      <blockquote>“TML Creates transformed our wedding day into a beautiful film we keep replaying.” — Ada & Uche</blockquote>
+      <blockquote>“Professional, calm, and creative from planning to final delivery.” — The Elim Team</blockquote>
+      <blockquote>“Our brand reels now look world-class and convert better online.” — Dwell Interiors</blockquote>
+    </section>
+
+    <section class="container final-cta">
+      <h2>Ready to create something unforgettable?</h2>
+      <a class="btn" href="booking.html">Book Now</a>
+    </section>
+  </main>
+
+  <a href="#" class="whatsapp-float" id="waFloat" aria-label="Open WhatsApp chat">WhatsApp</a>
+
+  <div id="mediaModal" class="modal" aria-hidden="true"><button id="closeModal" class="close">×</button><div id="modalContent"></div></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
